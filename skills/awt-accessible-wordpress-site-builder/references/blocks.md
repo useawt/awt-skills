@@ -1,6 +1,6 @@
 # AWT blocks: attributes and allowed values
 
-Generated from AWT 2026.12.4. If the site runs a newer version, a block or value may
+Generated from AWT 2026.12.5. If the site runs a newer version, a block or value may
 be missing here: `awt-catalog.php block <name>` shows what the site really has, and
 the docs link under each block shows the current allowed values.
 
@@ -158,6 +158,7 @@ Docs: https://useawt.com/blocks/dropdown/
 - `invalid` (boolean = `false`). Renders the error state.
 - `invalidText` (string). The error message. It is announced to screen readers, not just colored red.
 - `disabled` (boolean = `false`). Renders the disabled state. Disabled controls are skipped by keyboard focus, so prefer hiding over disabling when you can.
+- `required` (boolean = `false`). Marks the field as required, in the markup and for screen readers. Following Carbon, a required field shows no mark: when most fields in a form are required, add (optional) to the labels of the others.
 - `size` (string = `"md"`). Allowed: sm, md, lg. The control height.
 - `name` (string). The field name submitted with the form.
 - `options` (array = `[{"value": "option-1", "label": "Option 1"}, {"value": "option-2", "label": "Option 2"}, {"value": "option-3", "label": "Option 3"}]`). The list of choices, one per line as label|value pairs.
